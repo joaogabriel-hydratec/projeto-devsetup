@@ -1,47 +1,36 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-br>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>cadastro.html</title>
+    <title>cadastro</title>
 </head>
-<body><h1>Faça seu Cadastro!</h1>
-    <h2>cadastro de novo usuario</h2>
-    <form action="">
-        <label for="nome">nome completo:</label><br>
-        <input 
-        type="text"
-        name="nome"
-        id="nome"
-        placeholder="digite seu nome"
-        >
-        <label for="data de nascimento"></label><br>
-        <input type="date" 
-        name="data de nascimento" 
-        id="data de nascimento">
-        <br><br>
-        <label for="email">email:</label><br>
-        <input
-        type="email"
-        name="email"
-        id="email"
-        placeholder="digite seu email"
-        >
+<body>
+    <h1>crie sua conta na devsetup</h1>
+    <nav>
+        <a href="index.html">volte para a pagina</a>
+     </nav><br><br>
+     <form action="">
+        <label for="name">nome completo</label><br>
+        <input type="text" name="nome" id="nome" placeholder="digite seu nome aqui"><br><br>
+        <label for="email">Email</label><br>
+        <input type="email" name="email" id="email" placeholder="digite seu email aqui"><br><br>
+        <label for="senha">senha</label><br>
+        <input type="password" name="senha" id="senha" placeholder="digite sua senha aqui"><br><br>
+        <label for="data-nacimento">data de nacimento</label><br>
+        <input type="date" name="data-nacimento" id="data-nacimento"><br><br>
+        <label for="genero">selecione seu tipo de serviço</label><br>
+        <input type="radio" name="tipo" id="clienye comum" value="cliente comum">
+        <label for="cliente comum">cliente comum</label>
+        <input type="radio" name="tipo" id="empresa" value="empresa">
+        <label for="empresa">empresa</label><br><br>
+        <p>seu interesse</p><select name="interesse" id="interesse">
+            <option value="hardware">hardware</option>
+            <option value="pecas">pecas</option>
+            <option value="desenvolvimento">desenvolvimento</option>
+        </select><br><br>
         <button type="submit">cadastrar</button>
-        <br>
-        <label for="senha">senha:</label><br>
-        <input 
-        type="password" 
-        name="senha" 
-        id="senha"
-        placeholder="digite sua senha">
-        <br>
-    <label for="gênero">escolha seu gênero:</label><br>
-        <input
-        type="radio"
-        name="masculino"
-        id="masculino"
-        value="masculino">
-    </from>
-    </body>
-    </html>
+        <button type="reset">limpar</button>
+     </form>
+</body>
+</html>
