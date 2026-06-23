@@ -4,33 +4,169 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>cadastro</title>
-</head>
+        <style>
+           * {
+           margin: 0;
+          padding: 0;
+          box-sizing: boder-box;
+      }
+
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            color: rgba(0, 0, 0, 0.237);
+            line-height: 1.7;
+      }
+
+      h1,
+      h2,
+      h3 {
+          color: #000000;
+            margin-bottom: 1rem;
+      }
+
+      p {
+          margin-bottom: 1rem;
+      }
+
+      a {
+        text-decoration: none;
+            color: inherit;
+      }
+
+      ul {
+          list-style: none;
+      }
+
+      .cabecalhoPrincipal {
+          background-color: #4e9ddd;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+      }
+
+      .nomeLogo {
+            font-size: 2.8rem;
+            font-weight: bold;
+            color: #32d6f3;
+        }
+
+          .listaNavegacao {
+            display: flex;
+            gap: 2rem;
+        }
+
+          .linkNav {
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .linkNav:hover {
+            color: #32d6f3;
+        }
+
+        .botaoPrincipal {
+        display: inline-block;
+        background-color: #082a74;
+        color:rgb(33, 118, 189);
+        padding:0.8rem 1.5rem;
+        border-radius: 4px;
+        font-weight: 1rem;
+        }
+
+        .botaoPrincipal:hover{
+            background-color: #21ac0f;
+            color: #227ccf;
+        }
+
+        .container{
+            padding: 4rem 5%;
+        }
+
+        .tituloSecao {
+            text-align: center;
+            font-size: 2.5rem ;
+            margin-bottom: 2rem;
+        }
+
+        .cadastroPipa {
+        background-color: #3f90b1;
+        text-align: center;
+        justify-content: center;
+        }
+
+        .gradeProdutos {
+          display: flex;
+          justify-content: center; 
+          align-items: center;     
+          min-height: 100vh;       
+          padding: 20px;
+        }
+
+
+        .gradeTabela table {
+        justify-content: center;
+        align-items: center;
+        background-color: #ffffff;
+        }
+
+        .cartaoProduto {
+            background-color:#ffffff;
+            border-radius: 16px;
+            padding: 1.5rem;
+            width: 600px;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            transition: transform 0.5s ease 
+        }
+
+        .cartaoProduto :hover {
+            transform: translateY(-5px)
+        }
+
+        .rodapePrincipal {
+            background-color: #111010;
+            color: #ffffff;
+            padding: 3rem 5%;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .rodapePrincipal h2,
+        .rodapePrincipal h3 {
+            color: #ffffff;
+        }
+        </style>
+</he ad>
 <body>
-    <h1>crie sua conta na devsetup</h1>
+    <h1>crie sua conta na devsetup</h1 class="cabecalhoPrincipal">
     <nav>
-        <a href="index.html">volte para a pagina</a>
+        <a href="index.html" style="color: #000000;">volte para a pagina</a>
      </nav><br><br>
-     <form action="">
-        <label for="nome">nome completo</label><br>
+     <form action="" class="cadastroPipa">
+        <label for="nome" style="color: #000000;">nome completo</label><br>
         <input type="text" name="nome" id="nome" placeholder="digite seu nome aqui"><br><br>
-        <label for="email">Email</label><br>
+        <label for="email" style="color: #000000;">Email</label><br>
         <input type="email" name="email" id="email" placeholder="digite seu email aqui"><br><br>
-        <label for="senha">senha</label><br>
+        <label for="senha" style="color: #000000;">senha</label><br>
         <input type="password" name="senha" id="senha" placeholder="digite sua senha aqui"><br><br>
-        <label for="data-nacimento">data de nacimento</label><br>
+        <label for="data-nacimento" style="color: #000000;">data de nacimento</label><br>
         <input type="date" name="data-nacimento" id="data-nacimento"><br><br>
-        <label for="cliente/empresa">selecione seu tipo de serviço</label><br>
+        <label for="cliente/empresa" style="color: #000000;">selecione seu tipo de serviço</label><br>
         <input type="radio" name="tipo" id="cliente-comum" value="cliente-comum">
-        <label for="cliente-comum">cliente comum</label>
+        <label for="cliente-comum" style="color: #000000;">cliente comum</label>
         <input type="radio" name="tipo" id="empresa" value="empresa">
-        <label for="empresa">empresa</label><br><br>
-        <p>seu interesse</p><select name="interesse" id="interesse">
-            <option value="hardware">hardware</option>
-            <option value="pecas">pecas</option>
-            <option value="desenvolvimento">desenvolvimento</option>
+        <label for="empresa" style="color: #000000;">empresa</label><br><br>
+        <p style="color: #000000;">seu interesse</p><select name="interesse" id="interesse">
+            <option value="hardware" style="color: #000000;">hardware</option>
+            <option value="pecas" style="color: #000000;">pecas</option>
+            <option value="desenvolvimento" style="color: #000000;">desenvolvimento</option>
         </select><br><br>
-        <button type="submit">cadastrar</button>
-        <button type="reset">limpar</button>
+        <button type="submit" style="color: #000000;">cadastrar</button>
+        <button type="reset" style="color: #000000;">limpar</button>
      </form>
 </body>
 </html>
