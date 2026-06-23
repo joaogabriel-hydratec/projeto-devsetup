@@ -76,8 +76,8 @@
         }
 
         .botaoPrincipal:hover{
-            background-color: #21ac0f;
-            color: #227ccf;
+            background-color: #3b90f8;
+            color: #42464a;
         }
 
         .container{
@@ -88,12 +88,6 @@
             text-align: center;
             font-size: 2.5rem ;
             margin-bottom: 2rem;
-        }
-
-        .cadastroPipa {
-        background-color: #3f90b1;
-        text-align: center;
-        justify-content: center;
         }
 
         .gradeProdutos {
@@ -122,7 +116,7 @@
         }
 
         .cartaoProduto :hover {
-            transform: translateY(-5px)
+            transform:translateY(-5px)
         }
 
         .rodapePrincipal {
@@ -142,31 +136,38 @@
         </style>
 </he ad>
 <body>
-    <h1>crie sua conta na devsetup</h1 class="cabecalhoPrincipal">
-    <nav>
-        <a href="index.html" style="color: #000000;">volte para a pagina</a>
-     </nav><br><br>
-     <form action="" class="cadastroPipa">
-        <label for="nome" style="color: #000000;">nome completo</label><br>
-        <input type="text" name="nome" id="nome" placeholder="digite seu nome aqui"><br><br>
-        <label for="email" style="color: #000000;">Email</label><br>
-        <input type="email" name="email" id="email" placeholder="digite seu email aqui"><br><br>
-        <label for="senha" style="color: #000000;">senha</label><br>
-        <input type="password" name="senha" id="senha" placeholder="digite sua senha aqui"><br><br>
-        <label for="data-nacimento" style="color: #000000;">data de nacimento</label><br>
-        <input type="date" name="data-nacimento" id="data-nacimento"><br><br>
-        <label for="cliente/empresa" style="color: #000000;">selecione seu tipo de serviço</label><br>
+ <section id="categorias" class="tituloSecao" style="background-color: #f1ecef; text-align: center; padding: 5rem 2rem; border-bottom: 4px solid #3588d0; ">
+    <h1>crie sua conta na devsetup</h1>
+    </section>
+    <a href="index.html" style="color: #000000;" class="tituloSecao">volte para a pagina</a>
+    <div style="max-width: 600px; margin: 0 auto; background: #ffffff; padding: 2rem; border-radius: 8px;box-shadow: 0 4px 10px rgba(0,0,0,0.5);">
+     <form action="#" class="container" style="background-color: #eeeeee;">
+        <div style="max-width: 600px; margin: 0 auto; background: #ffffff; padding: 2rem; border-radius: 8px;box-shadow: 0 4px 10px rgba(0,0,0,0.5);">
+        <label for="nome" style="font-weight: bold" style="color: #000000;">nome completo</label><br>
+        <input type="text" name="nome" id="nome" placeholder="digite seu nome aqui" style="width: 100%; padding: 0.8rem; margin: 0.5rem 0 1.5rem 0; border: 1px solid #cccccc; border-radius:
+                4px;"><br><br>
+        <label for="email" style="font-weight: bold" style="color: #000000;">Email</label><br>
+        <input type="email" name="email" id="email" placeholder="digite seu email aqui" style="width: 100%; padding: 0.8rem; margin: 0.5rem 0 1.5rem 0; border: 1px solid #cccccc; border-radius:
+                4px;"><br><br>
+        <label for="senha" style="font-weight: bold" style="color: #000000;">senha</label><br>
+        <input type="password" name="senha" id="senha" placeholder="digite sua senha aqui" style="width: 100%; padding: 0.8rem; margin: 0.5rem 0 1.5rem 0; border: 1px solid #cccccc; border-radius:
+                4px;"><br><br>
+        <label for="data-nacimento" style="font-weight: bold" style="color: #000000;">data de nacimento</label><br>
+        <input type="date" name="data-nacimento" id="data-nacimento" style="width: 100%; padding: 0.8rem; margin: 0.5rem 0 1.5rem 0; border: 1px solid #cccccc; border-radius:0">
+        <label for="cliente/empresa" style="font-weight: bold" style="color: #000000;">selecione seu tipo de serviço</label><br>
         <input type="radio" name="tipo" id="cliente-comum" value="cliente-comum">
-        <label for="cliente-comum" style="color: #000000;">cliente comum</label>
-        <input type="radio" name="tipo" id="empresa" value="empresa">
-        <label for="empresa" style="color: #000000;">empresa</label><br><br>
-        <p style="color: #000000;">seu interesse</p><select name="interesse" id="interesse">
-            <option value="hardware" style="color: #000000;">hardware</option>
-            <option value="pecas" style="color: #000000;">pecas</option>
+        <label for="cliente-comum"  style="font-weight: bold" style="color: #000000;">cliente comum</label>
+        <input type="radio" name="tipo" style="font-weight: bold" style="color: #000000;" id="empresa" value="empresa">
+        <label for="empresa"style="font-weight: bold" style="color: #000000;">empresa</label><br><br>
+        <p  style="font-weight: bold" style="color: #000000;">seu interesse</p><select name="interesse" id="interesse" style="width: 100%; padding: 0.8rem; margin: 0.5rem 0 1.5rem 0; border: 1px solid #cccccc; border-radius:0">
+            <option value="hardware"  style="font-weight: bold" style="color: #000000;">hardware</option>
+            <option value="pecas" style="font-weight: bold" style="color: #000000;">peças</option>
             <option value="desenvolvimento" style="color: #000000;">desenvolvimento</option>
         </select><br><br>
-        <button type="submit" style="color: #000000;">cadastrar</button>
-        <button type="reset" style="color: #000000;">limpar</button>
+        <button type="submit" style="color: #000000;" class="botaoPrincipal">cadastrar</button>
+        <button type="reset" style="color: #000000;" class="botaoPrincipal">limpar</button>
+        </div>
+        </div>
      </form>
 </body>
 </html>
